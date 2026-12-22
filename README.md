@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Prince Kumar</h1>
 <h3 align="center">🚀 Future Developer | 🎮 Gamer | 💻 Tech Enthusiast</h3>
 
----
+----
 
 <img align="right" alt="coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
